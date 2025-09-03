@@ -1,0 +1,206 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color:rgb(65, 65, 65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div {
+    background-color: whitesmoke;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow:  2px 2px 2px black;
+    border: solid 1px black;
+    width: 40vw;
+    text-align: center;
+
+}
+
+img {
+    margin-top: 30px;
+    width: 30%;
+
+}
+
+h1 {
+    font-size: 20px;
+}
+
+#celular-pequeno{
+    display: none
+}
+
+#celular-medio{
+    display: none
+}
+
+#tablet{
+    display: none
+}
+
+#notebook{
+    display: none
+}
+
+#desktop{
+    display: none
+}
+
+#tv{
+    display: block
+}
+
+@media (max-width: 480px) {
+    h1 {
+        color: rgb(0, 0, 0);
+    }
+    #celular-pequeno{
+        display: block
+    }
+    
+    #celular-medio{
+        display: none
+    }
+    
+    #tablet{
+        display: none
+    }
+    
+    #notebook{
+        display: none
+    }
+    
+    #desktop{
+        display: none
+    }
+    
+    #tv{
+        display: none
+    }
+
+}
+
+@media (min-width:481px) and (max-width:768px){
+
+    
+    #celular-pequeno{
+        display: None
+    }
+    
+    #celular-medio{
+        display: block
+    }
+    
+    #tablet{
+        display: none
+    }
+    
+    #notebook{
+        display: none
+    }
+    
+    #desktop{
+        display: none
+    }
+    
+    #tv{
+        display: none
+    }
+
+}
+
+@media (min-width:769px) and (max-width:1024px){
+
+    
+    #celular-pequeno{
+        display: None
+    }
+    
+    #celular-medio{
+        display: none
+    }
+    
+    #tablet{
+        display: block
+    }
+    
+    #notebook{
+        display: none
+    }
+    
+    #desktop{
+        display: none
+    }
+    
+    #tv{
+        display: none
+    }
+
+}
+
+@media (min-width:1025px) and (max-width:1440px){
+
+    
+    #celular-pequeno{
+        display: None
+    }
+    
+    #celular-medio{
+        display: none
+    }
+    
+    #tablet{
+        display: none
+    }
+    
+    #notebook{
+        display: block
+    }
+    
+    #desktop{
+        display: none
+    }
+    
+    #tv{
+        display: none
+    }
+
+}
+
+@media (min-width:1441px) and (max-width:1920px){
+
+    
+    #celular-pequeno{
+        display: None
+    }
+    
+    #celular-medio{
+        display: none
+    }
+    
+    #tablet{
+        display: none
+    }
+    
+    #notebook{
+        display: none
+    }
+    
+    #desktop{
+        display: block
+    }
+    
+    #tv{
+        display: none
+    }
+
+}
+
